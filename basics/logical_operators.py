@@ -4,7 +4,7 @@ b1 = True
 b2 = False
 
 print("Práctica 1")
-#Con el comando "and", si una de las condiciones es falsa, sobreescribe a la otra
+#Con el comando "and", si una de las condiciones es falsa, sobreescribe a la otra ((False > True))
 
 print(f"El tipo de variable que es 'b1' es {type(b1)} y su valor es {int(b1)} respectivamente")
 print(f"El tipo de variable que es 'b2' es {type(b2)} y su valor es {int(b2)} respectivamente")
@@ -20,7 +20,7 @@ if condition1 and condition2 and condition3:
     print("Todas las condiciones son cumplidas")
 
 print("Práctica 2")
-#Con el comando "or", si una de las condiciones es verdadera, sobreescribe a la otra
+#Con el comando "or", si una de las condiciones es verdadera, sobreescribe a la otra ((True > False))
 
 print(condition1 or condition2)
 print(condition1 or condition3)
@@ -37,4 +37,4 @@ print(f"Condition1 = {condition1}, Condition2 = {condition2}, Condition3 = {cond
 if not condition1 and condition2 or condition3:
     print("Una de las condiciones se cumple")
 
-print("Prioridad de operadores lógicos: ", False or False and True or False) #Prioridad de operadores lógicos:  True
+print("Prioridad de operadores lógicos: ", False or True and False or False) #Prioridad de operadores lógicos:  True
