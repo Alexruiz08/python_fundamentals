@@ -21,7 +21,7 @@ result = num2 // num1
 print("El resultado de la división entera es", result)
 #Módulo (El resto de la división)
 result = num2 % num1
-print("El módulo es", result)
+print(f"El módulo es {result}")
 
 
 num1 = 2
